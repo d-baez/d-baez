@@ -4,7 +4,7 @@ I learn by building: give me a project over a textbook any day.
 
 - 🔭 **Currently working on:** [d-baez.github.io](https://d-baez.github.io) (my personal site) & **Calendario** (Python calendar app)
 - 🌱 **Exploring:** Python, Java, HTML/CSS/JS, and a bit of AI/computer vision
-- 🛠️ **Other things I've built:** a DJ project, a soundboard, Breakout clone, facial recognition experiments, a Ricoh resource monitor
+- 🛠️ **Other things I've built:** a DJ project, a soundboard, 
 - 📫 **Reach me:** hello(at)danielbaez.xyz or social media
 - 😄 **Pronouns:** he/they/él
 - ⚡ **Fun fact:** I'm a visual, hands-on learner. I'd rather break something and fix it than read about it.
