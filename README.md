@@ -2,7 +2,7 @@
 
 I learn by building: give me a project over a textbook any day.
 
-- 🔭 **Currently working on:** [d-baez.github.io](https://d-baez.github.io) (my personal site) & **Calendario** (Python calendar app)
+- 🔭 **Currently working on:** [danielbaez.xyz](https://danielbaez.xyz) (my personal site) & **Calendario** (Python calendar app)
 - 🌱 **Exploring:** Python, Java, HTML/CSS/JS, and a bit of AI/computer vision
 - 🛠️ **Other things I've built:** a DJ project, a soundboard, 
 - 📫 **Reach me:** hello(at)danielbaez.xyz or social media
@@ -19,5 +19,3 @@ I learn by building: give me a project over a textbook any day.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-#### 🗺️ Learning roadmap
-[![roadmap.sh](https://roadmap.sh/card/tall/668def967d03d0bb6d7123ef?variant=dark)](https://roadmap.sh)
